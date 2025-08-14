@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Prescription Verification</title>
+    <style>
+      :root{
+        --primary:#2563EB;
+        --success:#059669;
+        --warning:#EA580C;
+        --danger:#DC2626;
+        --bg:#F8FAFC;
+        --card:#FFFFFF;
+        --muted:#64748B;
+      }
+      html,body,#root{height:100%}
+      body{margin:0;background:var(--bg);font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'}
+      .container{max-width:1100px;margin:0 auto;padding:24px}
+      .card{background:var(--card);border:1px solid #e5e7eb;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,0.05);padding:20px}
+      .title{font-size:28px;color:#0f172a;margin:0 0 8px}
+      .subtitle{color:var(--muted);margin:0 0 20px}
+      .grid{display:grid;gap:16px}
+      @media(min-width:960px){.grid{grid-template-columns:1.2fr .8fr}}
+      .badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px}
+      .badge.ok{background:#E8F5E9;color:#1B5E20}
+      .badge.warn{background:#FFF7ED;color:#9A3412}
+      .badge.danger{background:#FEE2E2;color:#991B1B}
+      table{width:100%;border-collapse:collapse}
+      th,td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:left;vertical-align:top}
+      th{background:#f1f5f9}
+      .btn{background:var(--primary);color:#fff;border:none;padding:10px 14px;border-radius:10px;cursor:pointer}
+      .btn:disabled{opacity:0.6;cursor:not-allowed}
+      textarea{width:100%;min-height:140px;border:1px solid #e5e7eb;border-radius:12px;padding:12px;font-size:14px;resize:vertical}
+      input[type="number"]{width:100%;border:1px solid #e5e7eb;border-radius:10px;padding:10px;font-size:14px}
+      .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
